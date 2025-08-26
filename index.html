@@ -1,0 +1,552 @@
+<div class="stMainBlockContainer block-container st-emotion-cache-1w723zb e4man114" data-testid="stMainBlockContainer"><div direction="column" height="auto" class="stVerticalBlock st-emotion-cache-8fjoqp e1msl4mp2" data-testid="stVerticalBlock"><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><style>
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
+    [data-testid="stSidebar"] {display: none;}
+    [data-testid="collapsedControl"] {display: none;}
+    button[title="View fullscreen"] {display: none;}
+    .stDeployButton {display: none;}
+    section[data-testid="stSidebar"] {display: none;}
+    .st-emotion-cache-1y9tyez {display: none !important;}
+    .edtmxes15 {display: none !important;}
+    body, .main, .stApp, [data-testid="stAppViewContainer"] {
+        background-color: #18191A !important;
+        color: #F5F6F7 !important;
+    }
+    label, .stTextInput label, .stNumberInput label, .stSelectbox label, .stMultiSelect label, .stSlider label, .stRadio label, .stCheckbox label, .stMarkdown, .stDataFrame, .stTable, .stTable th, .stTable td, .stDataFrame th, .stDataFrame td, .stCaption, .stSubheader, .stHeader, .stText, .stExpander, .stExpanderHeader, .stExpanderContent, .stTabs, .stTabs [data-baseweb="tab"], .stTabs [aria-selected="true"], .stMetric, .stAlert, .stSuccess, .stError, .stWarning, .stInfo, .stForm, .stProgress, .stProgress > div > div, .stButton>button, .stRadio, .stCheckbox, .stSelectbox, .stMultiSelect, .stNumberInput, .stSlider, .stTextInput, .stMarkdown > div > div, .stTable > div, .stTable > div > div, .stTable > div > div > div, .stTable > div > div > div > div, .stTable > div > div > div > div > div, .stTable > div > div > div > div > div > div, .stTable > div > div > div > div > div > div > div, .stTable > div > div > div > div > div > div > div > div {
+        color: #F5F6F7 !important;
+    }
+    .stTable, .stDataFrame {
+        background-color: #23272B !important;
+    }
+    .stTable th, .stTable td, .stDataFrame th, .stDataFrame td {
+        color: #F5F6F7 !important;
+        background-color: #23272B !important;
+    }
+    .stTextInput > div > input, .stNumberInput > div > input, .stSelectbox > div, .stMultiSelect > div, .stSlider > div, .stTextArea > div > textarea {
+        color: #F5F6F7 !important;
+        background-color: #18191A !important;
+    }
+    .stTextInput > div > input::placeholder, .stNumberInput > div > input::placeholder, .stTextArea > div > textarea::placeholder {
+        color: #b0b3b8 !important;
+    }
+    .stMarkdown a, .stTable a, .stDataFrame a {
+        color: #2196F3 !important;
+    }
+    .stButton>button {
+        width: 100%;
+        background-color: #2196F3;
+        color: white;
+        padding: 0.5rem 1rem;
+        border: none;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        transition: background-color 0.3s;
+    }
+    .stButton>button:hover {
+        background-color: #1565C0;
+    }
+    /* Styling untuk menu waktu makan */
+    div[data-testid="stButton"] button {
+        background-color: #23272B;
+        color: #F5F6F7;
+        border: 1px solid #23272B;
+        transition: all 0.3s ease;
+    }
+    div[data-testid="stButton"] button:hover {
+        background-color: #2c3136;
+        border-color: #2c3136;
+    }
+    div[data-testid="stButton"] button[kind="primary"] {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+    }
+    div[data-testid="stButton"] button[kind="primary"]:hover {
+        background-color: #388E3C;
+    }
+    /* Styling untuk container menu waktu makan */
+    .meal-nav-container {
+        background-color: #23272B;
+        padding: 1rem;
+        border-radius: 0.5rem;
+        margin: 1rem 0;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    /* Styling untuk kolom menu waktu makan */
+    .meal-nav-column {
+        padding: 0.5rem;
+    }
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+        color: #2196F3;
+        text-align: center;
+    }
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+        color: #81C784;
+    }
+    h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        color: #4CAF50;
+    }
+    .stMetric {
+        background-color: #23272B;
+        color: #F5F6F7;
+        padding: 1.5rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    .stExpander {
+        background-color: #23272B;
+        border-radius: 0.5rem;
+        margin-bottom: 1rem;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    .stForm {
+        background-color: #23272B;
+        padding: 2rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    .stSelectbox, .stNumberInput, .stMultiselect {
+
+        border-radius: 0.3rem;
+        border: 1px solid #23272B;
+        color: #F5F6F7;
+    }
+    .stMarkdown {
+        color: #F5F6F7;
+    }
+    .stAlert {
+        border-radius: 0.5rem;
+    }
+    .stProgress {
+        background-color: #23272B;
+        border-radius: 0.5rem;
+    }
+    .stProgress > div > div {
+        background-color: #2196F3;
+    }
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 2rem;
+    }
+    .stTabs [data-baseweb="tab"] {
+        height: 3rem;
+        white-space: pre-wrap;
+        background-color: #23272B;
+        border-radius: 0.5rem;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+        color: #F5F6F7;
+    }
+
+    /* Perbaikan untuk teks dalam expander */
+    .streamlit-expanderHeader {
+        color: #2196F3;
+        font-weight: 600;
+    }
+    .streamlit-expanderContent {
+        color: #F5F6F7;
+    }
+    /* Perbaikan untuk teks dalam metric */
+    .stMetric {
+        color: #F5F6F7;
+    }
+    .stMetric > div > div {
+        color: #F5F6F7;
+    }
+    /* Perbaikan untuk teks dalam selectbox dan multiselect */
+    .stSelectbox > div, .stMultiSelect > div {
+        background-color: #23272B !important;
+        color: #F5F6F7 !important;
+        border: 1px solid #23272B !important;
+    }
+    .stSelectbox > div:focus, .stMultiSelect > div:focus {
+        outline: 2px solid #2196F3 !important;
+    }
+    /* Input number (usia, tinggi, berat) background putih, teks gelap */
+    .stNumberInput > div > input {
+        background-color: #fff !important;
+        color: #23272B !important;
+    }
+    /* Selectbox default (belum diklik) background putih, teks gelap */
+    .stSelectbox, .stSelectBox, .stSelectbox > div, .stSelectBox > div, .stSelectbox [data-baseweb="select"], .stSelectBox [data-baseweb="select"], .stSelectbox [data-baseweb="select"] > div, .stSelectBox [data-baseweb="select"] > div {
+        color: #23272B !important;
+        border: 1px solid #23272B !important;
+    }
+    /* Dropdown popup dan option tetap gelap */
+    .stSelectbox [data-baseweb="popover"], .stSelectBox [data-baseweb="popover"], .stSelectbox [data-baseweb="option"], .stSelectBox [data-baseweb="option"], .stSelectbox [role="listbox"], .stSelectBox [role="listbox"] {
+        background-color: #23272B !important;
+        color: #F5F6F7 !important;
+    }
+    .stSelectbox [data-baseweb="option"]:hover, .stSelectBox [data-baseweb="option"]:hover {
+        background-color: #18191A !important;
+        color: #2196F3 !important;
+    }
+    /* Perbaikan untuk teks dalam radio button */
+    .stRadio > div > div {
+        color: #F5F6F7;
+    }
+    /* Perbaikan untuk teks dalam checkbox */
+    .stCheckbox > div > div {
+        color: #F5F6F7;
+    }
+    /* Perbaikan untuk teks dalam alert */
+    .stAlert > div > div {
+        color: #F5F6F7;
+    }
+    /* Perbaikan untuk teks dalam markdown */
+    .stMarkdown > div > div {
+        color: #F5F6F7;
+    }
+    /* Perbaikan untuk teks dalam caption */
+    .stCaption {
+        color: #81C784;
+    }
+    /* Perbaikan untuk teks dalam subheader */
+    .stSubheader {
+        color: #81C784;
+    }
+    /* Perbaikan untuk teks dalam success message */
+    .stSuccess {
+        color: #2196F3;
+    }
+    /* Perbaikan untuk teks dalam error message */
+    .stError {
+        color: #FF3F33;
+    }
+    /* Perbaikan untuk teks dalam warning message */
+    .stWarning {
+        color: #FF3F33;
+    }
+    /* Perbaikan untuk teks dalam info message */
+    .stInfo {
+        color: #2196F3;
+    }
+    /* Full height untuk halaman home/welcome */
+    .stApp, [data-testid="stAppViewContainer"] {
+        min-height: 100vh !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .main, .block-container, [data-testid="stAppViewContainer"] {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 1.5rem !important;
+        }
+        h2 {
+            font-size: 1.2rem !important;
+        }
+        h3 {
+            font-size: 1rem !important;
+        }
+        .stButton>button, div[data-testid="stButton"] button {
+            font-size: 0.95rem !important;
+            padding: 0.4rem 0.5rem !important;
+        }
+        .main, .block-container, [data-testid="stAppViewContainer"] {
+            padding-left: 0.5rem !important;
+            padding-right: 0.5rem !important;
+        }
+        .meal-nav-container {
+            padding: 0.5rem !important;
+        }
+        .stMetric {
+            padding: 0.7rem !important;
+            font-size: 0.95rem !important;
+        }
+        .stForm {
+            padding: 1rem !important;
+        }
+        .stTabs [data-baseweb="tab"] {
+            font-size: 0.95rem !important;
+            padding-top: 0.2rem !important;
+            padding-bottom: 0.2rem !important;
+        }
+        label, .stTextInput label, .stNumberInput label, .stSelectbox label, .stMultiSelect label, .stSlider label, .stRadio label, .stCheckbox label {
+            font-size: 0.95rem !important;
+        }
+        .stTextInput > div > input, .stNumberInput > div > input, .stSelectbox > div, .stMultiSelect > div, .stSlider > div, .stTextArea > div > textarea {
+            font-size: 0.95rem !important;
+        }
+        .stTable, .stDataFrame, .stTable th, .stTable td, .stDataFrame th, .stDataFrame td {
+            font-size: 0.9rem !important;
+        }
+    }
+    /* Styling khusus untuk button di form alokasi kalori */
+    button:has(span[data-testid="stMarkdownContainer"]:contains("Dapatkan Rekomendasi")),
+    .stButton>button, div[data-testid="stButton"] button {
+        color: #fff !important;
+        background-color: #2196F3 !important;
+    }
+    button:has(span[data-testid="stMarkdownContainer"]:contains("Dapatkan Rekomendasi")):hover,
+    .stButton>button:hover, div[data-testid="stButton"] button:hover {
+        background-color: #1565C0 !important;
+    }
+    /* Button colorful untuk halaman home dan input */
+    .stButton > button, div[data-testid="stButton"] > button {
+        color: #fff !important;
+        font-weight: bold;
+        box-shadow: 0 2px 8px rgba(33,150,243,0.15);
+        border: none !important;
+    }
+    .stButton > button:hover, div[data-testid="stButton"] > button:hover {
+        background: linear-gradient(90deg, #2196F3 0%, #4CAF50 80%) !important;
+        color: #fff !important;
+        filter: brightness(1.1);
+    }
+    /* Button submit form khusus (Lanjut ke Alokasi Kalori) */
+    button[data-testid="stBaseButton-secondaryFormSubmit"] {
+        background: linear-gradient(90deg, #2196F3 0%, #4CAF50 80%) !important;
+        color: #fff !important;
+        font-weight: bold !important;
+        box-shadow: 0 2px 8px rgba(33,150,243,0.15);
+        border: none !important;
+    }
+    button[data-testid="stBaseButton-secondaryFormSubmit"]:hover {
+        background: linear-gradient(90deg, #2196F3 0%, #4CAF50 100%) !important;
+        color: #fff !important;
+        filter: brightness(1.1);
+    }
+    /* Hilangkan elemen kosong dan gap di dalam modal streamlit-modal */
+    div[data-modal-container] > div:empty {
+        display: none !important;
+    }
+    div[data-modal-container] {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    div[data-modal-container] .st-emotion-cache-17lr0tt {
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    /* Gradasi untuk menu waktu makan yang aktif di halaman result */
+    button[data-testid^="baseButton-meal_"][data-kind="primary"],
+    .meal-nav-column button[type="primary"],
+    .meal-nav-column .stButton>button[data-kind="primary"] {
+        background: linear-gradient(90deg, #2196F3 0%, #4CAF50 100%) !important;
+        color: #fff !important;
+        font-weight: bold;
+        border: none !important;
+        box-shadow: 0 2px 8px rgba(33,150,243,0.10);
+    }
+    .meal-nav-column button[type="primary"]:hover,
+    .meal-nav-column .stButton>button[data-kind="primary"]:hover {
+        filter: brightness(1.1);
+    }
+    /* Styling menu waktu makan di halaman result */
+    .meal-nav-column .stButton>button {
+        border-radius: 0.5rem !important;
+        font-weight: bold !important;
+        min-height: 44px;
+        margin-bottom: 0.5rem;
+        box-shadow: 0 2px 8px rgba(33,150,243,0.10);
+        border: 1.5px solid #2196F3 !important;
+        color: #2196F3 !important;
+        background: none !important;
+        transition: background 0.2s, color 0.2s;
+    }
+    .meal-nav-column .stButton>button[data-selected="true"],
+    .meal-nav-column .stButton>button.active-meal {
+        background: linear-gradient(90deg, #2196F3 0%, #4CAF50 100%) !important;
+        color: #fff !important;
+        border: none !important;
+    }
+    .meal-nav-column .stButton>button[data-selected="true"]:hover,
+    .meal-nav-column .stButton>button.active-meal:hover {
+        filter: brightness(1.1);
+    }
+    /* Custom multiselect badge (alergi/kategori) agar sesuai tema biru/hijau - selector generik */
+    .stMultiSelect [data-baseweb="tag"] {
+        background-color: #2196F3 !important;
+        color: #fff !important;
+        border: none !important;
+    }
+    .stMultiSelect [data-baseweb="tag"] svg {
+        color: #fff !important;
+    }
+    /* Custom number input increment/decrement button: putih saat normal, biru saat hover */
+    .stNumberInput button {
+        background-color: #fff !important;
+        color: #23272B !important;
+        border: 1.5px solid transparent !important;
+        border-radius: 0.4rem !important;
+        transition: background 0.2s, color 0.2s, border 0.2s;
+    }
+    .stNumberInput button:hover {
+        background-color: #2196F3 !important;
+        color: #fff !important;
+        border: 1.5px solid #2196F3 !important;
+    }
+    /* Number input: field dan tombol putih, teks gelap */
+    .stNumberInput > div {
+        background-color: #fff !important;
+    }
+    .stNumberInput input {
+        background-color: #fff !important;
+        color: #23272B !important;
+    }
+</style></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stHeading" data-testid="stHeading"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div data-testid="stHeadingWithActionElements" class="st-emotion-cache-1t8vfw5 e1fxfrsf2"><h1 id="selamat-datang-di-aplikasi-rekomendasi-makanan">Input Data<span data-testid="stHeaderActionElements" class="st-emotion-cache-gi0tri e1fxfrsf3"><a href="#selamat-datang-di-aplikasi-rekomendasi-makanan" class="st-emotion-cache-1tg4cha e1fxfrsf1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h3a5 5 0 0 1 5 5 5 5 0 0 1-5 5h-3m-6 0H6a5 5 0 0 1-5-5 5 5 0 0 1 5-5h3"></path><line x1="8" y1="12" x2="16" y2="12"></line></svg></a></span></h1></div></div></div></div><div data-testid="stLayoutWrapper" width="100%" height="auto" overflow="visible" class="st-emotion-cache-hjhvlk e1msl4mp3"><div class="stForm st-emotion-cache-1igbtml emjbblw1" data-testid="stForm" overflow="visible"><div direction="column" height="100%" class="stVerticalBlock st-emotion-cache-ko87jo e1msl4mp2" data-testid="stVerticalBlock"><div direction="row" class="stHorizontalBlock st-emotion-cache-rra9ig e1msl4mp2" data-testid="stHorizontalBlock" data-test-scroll-behavior="normal"><div class="stColumn st-emotion-cache-1i94pul e1msl4mp1" data-testid="stColumn"><div direction="column" height="100%" class="stVerticalBlock st-emotion-cache-ko87jo e1msl4mp2" data-testid="stVerticalBlock"><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stHeading" data-testid="stHeading"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div data-testid="stHeadingWithActionElements" class="st-emotion-cache-1t8vfw5 e1fxfrsf2"><h3 id="data-pribadi">Data Pribadi<span data-testid="stHeaderActionElements" class="st-emotion-cache-gi0tri e1fxfrsf3"><a href="#data-pribadi" class="st-emotion-cache-1tg4cha e1fxfrsf1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h3a5 5 0 0 1 5 5 5 5 0 0 1-5 5h-3m-6 0H6a5 5 0 0 1-5-5 5 5 0 0 1 5-5h3"></path><line x1="8" y1="12" x2="16" y2="12"></line></svg></a></span></h3></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stSelectbox" data-testid="stSelectbox"><label data-testid="stWidgetLabel" aria-hidden="true" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Jenis Kelamin</p></div></label><div data-baseweb="select" class="st-ae st-af st-ag st-ba st-ai st-aj st-bb st-bc st-b8"><div class="st-au st-ax st-av st-aw st-bb st-bd st-b8 st-b3 st-b4 st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-b1 st-bo st-bp st-bq st-br st-bs st-bt st-bu st-bv"><div class="st-bb st-bc st-bw st-bx st-by st-b3 st-bz st-c0 st-bd st-c1 st-c2 st-c3 st-c4"><div value="pria" class="st-c5 st-bb st-b6 st-c6 st-c7 st-bd st-c8 st-c9 st-ca">pria</div><div class="st-bc st-cb st-c7 st-cc st-cd st-ce st-cf st-cg st-ay st-bb st-ch st-ar st-as st-ci st-b5 st-cj st-ck st-cl st-cm st-am st-cn"><input aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" aria-label="Selected pria. Jenis Kelamin" role="combobox" tabindex="0" class="st-ae st-af st-co st-ba st-ai st-aj st-bp st-cp st-di st-c7 st-cr st-cd st-ce st-cf st-cg st-ay st-cb st-ch st-ar st-as st-b6 st-b5 st-cj st-ck st-cl st-cm" value=""><div class="st-ae st-af st-co st-ba st-ai st-aj st-cs st-ct st-cu st-cv st-cw st-cx st-cy"></div></div></div><div class="st-bb st-bc st-b3 st-cz st-bz st-d0 st-c4"><svg data-baseweb="icon" title="open" viewBox="0 0 24 24" class="st-cb st-d1 st-bp st-d2 st-d3" style="cursor: pointer;"><title>open</title><path transform="rotate(270, 12, 12)" fill-rule="evenodd" clip-rule="evenodd" d="M9 12C9 12.2652 9.10536 12.5196 9.29289 12.7071L13.2929 16.7071C13.6834 17.0976 14.3166 17.0976 14.7071 16.7071C15.0976 16.3166 15.0976 15.6834 14.7071 15.2929L11.4142 12L14.7071 8.70711C15.0976 8.31658 15.0976 7.68342 14.7071 7.29289C14.3166 6.90237 13.6834 6.90237 13.2929 7.29289L9.29289 11.2929C9.10536 11.4804 9 11.7348 9 12Z"></path></svg></div></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stNumberInput" data-testid="stNumberInput"><label data-testid="stWidgetLabel" aria-hidden="true" for="number_input_1" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Usia</p></div></label><div class="st-emotion-cache-17j7umw eaba2yi0" data-testid="stNumberInputContainer"><div data-baseweb="input" class="st-bb st-b3 st-bd st-b8 st-d4 st-d5 st-d6 st-d7 st-bj st-bk st-bl st-bm st-d8 st-b1 st-bo st-d9 st-da st-db st-dc st-ae st-af st-co st-ah st-ai st-aj st-bq st-br st-bs st-bt st-bu st-cl st-cm"><div data-baseweb="base-input" class="st-b3 st-b8 st-dd st-b1 st-bo st-ae st-af st-co st-ah st-ai st-aj st-bp st-bu st-db st-dc"><input aria-label="Usia" aria-invalid="false" aria-required="false" autocomplete="on" id="number_input_1" inputmode="" name="" placeholder="" type="number" min="1" max="100" step="1" data-testid="stNumberInputField" class="st-bb st-cc st-d4 st-d5 st-d6 st-d7 st-cd st-cf st-ce st-cg st-ch st-b8 st-de st-c7 st-be st-df st-c1 st-c2 st-c3 st-c4 st-ae st-af st-ag st-ba st-ai st-aj st-bp st-dg st-dh" value="25"></div></div><div class="st-emotion-cache-1k5fi8b eaba2yi1"><button data-testid="stNumberInputStepDown" tabindex="-1" class="st-emotion-cache-1h4y01t eaba2yi2"><svg viewBox="0 0 8 8" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" color="inherit" class="e10vaf9m1 st-emotion-cache-14zer8g ex0cdmw0"><path d="M0 3v2h8V3H0z"></path></svg></button><button data-testid="stNumberInputStepUp" tabindex="-1" class="st-emotion-cache-1h4y01t eaba2yi2"><svg viewBox="0 0 8 8" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" color="inherit" class="e10vaf9m1 st-emotion-cache-14zer8g ex0cdmw0"><path d="M3 0v3H0v2h3v3h2V5h3V3H5V0H3z"></path></svg></button></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stNumberInput" data-testid="stNumberInput"><label data-testid="stWidgetLabel" aria-hidden="true" for="number_input_2" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Tinggi Badan (cm)</p></div></label><div class="st-emotion-cache-17j7umw eaba2yi0" data-testid="stNumberInputContainer"><div data-baseweb="input" class="st-bb st-b3 st-bd st-b8 st-d4 st-d5 st-d6 st-d7 st-bj st-bk st-bl st-bm st-d8 st-b1 st-bo st-d9 st-da st-db st-dc st-ae st-af st-co st-ah st-ai st-aj st-bq st-br st-bs st-bt st-bu st-cl st-cm"><div data-baseweb="base-input" class="st-b3 st-b8 st-dd st-b1 st-bo st-ae st-af st-co st-ah st-ai st-aj st-bp st-bu st-db st-dc"><input aria-label="Tinggi Badan (cm)" aria-invalid="false" aria-required="false" autocomplete="on" id="number_input_2" inputmode="" name="" placeholder="" type="number" min="50" max="250" step="1" data-testid="stNumberInputField" class="st-bb st-cc st-d4 st-d5 st-d6 st-d7 st-cd st-cf st-ce st-cg st-ch st-b8 st-de st-c7 st-be st-df st-c1 st-c2 st-c3 st-c4 st-ae st-af st-ag st-ba st-ai st-aj st-bp st-dg st-dh" value="170"></div></div><div class="st-emotion-cache-1k5fi8b eaba2yi1"><button data-testid="stNumberInputStepDown" tabindex="-1" class="st-emotion-cache-1h4y01t eaba2yi2"><svg viewBox="0 0 8 8" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" color="inherit" class="e10vaf9m1 st-emotion-cache-14zer8g ex0cdmw0"><path d="M0 3v2h8V3H0z"></path></svg></button><button data-testid="stNumberInputStepUp" tabindex="-1" class="st-emotion-cache-1h4y01t eaba2yi2"><svg viewBox="0 0 8 8" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" color="inherit" class="e10vaf9m1 st-emotion-cache-14zer8g ex0cdmw0"><path d="M3 0v3H0v2h3v3h2V5h3V3H5V0H3z"></path></svg></button></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stNumberInput" data-testid="stNumberInput"><label data-testid="stWidgetLabel" aria-hidden="true" for="number_input_3" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Berat Badan (kg)</p></div></label><div class="st-emotion-cache-17j7umw eaba2yi0" data-testid="stNumberInputContainer"><div data-baseweb="input" class="st-bb st-b3 st-bd st-b8 st-d4 st-d5 st-d6 st-d7 st-bj st-bk st-bl st-bm st-d8 st-b1 st-bo st-d9 st-da st-db st-dc st-ae st-af st-co st-ah st-ai st-aj st-bq st-br st-bs st-bt st-bu st-cl st-cm"><div data-baseweb="base-input" class="st-b3 st-b8 st-dd st-b1 st-bo st-ae st-af st-co st-ah st-ai st-aj st-bp st-bu st-db st-dc"><input aria-label="Berat Badan (kg)" aria-invalid="false" aria-required="false" autocomplete="on" id="number_input_3" inputmode="" name="" placeholder="" type="number" min="20" max="200" step="1" data-testid="stNumberInputField" class="st-bb st-cc st-d4 st-d5 st-d6 st-d7 st-cd st-cf st-ce st-cg st-ch st-b8 st-de st-c7 st-be st-df st-c1 st-c2 st-c3 st-c4 st-ae st-af st-ag st-ba st-ai st-aj st-bp st-dg st-dh" value="60"></div></div><div class="st-emotion-cache-1k5fi8b eaba2yi1"><button data-testid="stNumberInputStepDown" tabindex="-1" class="st-emotion-cache-1h4y01t eaba2yi2"><svg viewBox="0 0 8 8" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" color="inherit" class="e10vaf9m1 st-emotion-cache-14zer8g ex0cdmw0"><path d="M0 3v2h8V3H0z"></path></svg></button><button data-testid="stNumberInputStepUp" tabindex="-1" class="st-emotion-cache-1h4y01t eaba2yi2"><svg viewBox="0 0 8 8" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" color="inherit" class="e10vaf9m1 st-emotion-cache-14zer8g ex0cdmw0"><path d="M3 0v3H0v2h3v3h2V5h3V3H5V0H3z"></path></svg></button></div></div></div></div></div></div><div class="stColumn st-emotion-cache-1i94pul e1msl4mp1" data-testid="stColumn"><div direction="column" height="100%" class="stVerticalBlock st-emotion-cache-ko87jo e1msl4mp2" data-testid="stVerticalBlock"><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stHeading" data-testid="stHeading"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div data-testid="stHeadingWithActionElements" class="st-emotion-cache-1t8vfw5 e1fxfrsf2"><h3 id="level-aktivitas">Level Aktivitas<span data-testid="stHeaderActionElements" class="st-emotion-cache-gi0tri e1fxfrsf3"><a href="#level-aktivitas" class="st-emotion-cache-1tg4cha e1fxfrsf1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h3a5 5 0 0 1 5 5 5 5 0 0 1-5 5h-3m-6 0H6a5 5 0 0 1-5-5 5 5 0 0 1 5-5h3"></path><line x1="8" y1="12" x2="16" y2="12"></line></svg></a></span></h3></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stSelectbox" data-testid="stSelectbox"><label data-testid="stWidgetLabel" aria-hidden="true" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Level Aktivitas</p></div></label><div data-baseweb="select" class="st-ae st-af st-ag st-ba st-ai st-aj st-bb st-bc st-b8"><div class="st-au st-ax st-av st-aw st-bb st-bd st-b8 st-b3 st-b4 st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-b1 st-bo st-bp st-bq st-br st-bs st-bt st-bu st-bv"><div class="st-bb st-bc st-bw st-bx st-by st-b3 st-bz st-c0 st-bd st-c1 st-c2 st-c3 st-c4"><div value="Sangat Sedikit Bergerak" class="st-c5 st-bb st-b6 st-c6 st-c7 st-bd st-c8 st-c9 st-ca">Sangat Sedikit Bergerak</div><div class="st-bc st-cb st-c7 st-cc st-cd st-ce st-cf st-cg st-ay st-bb st-ch st-ar st-as st-ci st-b5 st-cj st-ck st-cl st-cm st-am st-cn"><input aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" aria-label="Selected Sangat Sedikit Bergerak. Level Aktivitas" role="combobox" tabindex="0" class="st-ae st-af st-co st-ba st-ai st-aj st-bp st-cp st-di st-c7 st-cr st-cd st-ce st-cf st-cg st-ay st-cb st-ch st-ar st-as st-b6 st-b5 st-cj st-ck st-cl st-cm" value=""><div class="st-ae st-af st-co st-ba st-ai st-aj st-cs st-ct st-cu st-cv st-cw st-cx st-cy"></div></div></div><div class="st-bb st-bc st-b3 st-cz st-bz st-d0 st-c4"><svg data-baseweb="icon" title="open" viewBox="0 0 24 24" class="st-cb st-d1 st-bp st-d2 st-d3" style="cursor: pointer;"><title>open</title><path transform="rotate(270, 12, 12)" fill-rule="evenodd" clip-rule="evenodd" d="M9 12C9 12.2652 9.10536 12.5196 9.29289 12.7071L13.2929 16.7071C13.6834 17.0976 14.3166 17.0976 14.7071 16.7071C15.0976 16.3166 15.0976 15.6834 14.7071 15.2929L11.4142 12L14.7071 8.70711C15.0976 8.31658 15.0976 7.68342 14.7071 7.29289C14.3166 6.90237 13.6834 6.90237 13.2929 7.29289L9.29289 11.2929C9.10536 11.4804 9 11.7348 9 12Z"></path></svg></div></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stHeading" data-testid="stHeading"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div data-testid="stHeadingWithActionElements" class="st-emotion-cache-1t8vfw5 e1fxfrsf2"><h3 id="alergi-dan-kategori-makanan">Alergi dan Kategori Makanan<span data-testid="stHeaderActionElements" class="st-emotion-cache-gi0tri e1fxfrsf3"><a href="#alergi-dan-kategori-makanan" class="st-emotion-cache-1tg4cha e1fxfrsf1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h3a5 5 0 0 1 5 5 5 5 0 0 1-5 5h-3m-6 0H6a5 5 0 0 1-5-5 5 5 0 0 1 5-5h3"></path><line x1="8" y1="12" x2="16" y2="12"></line></svg></a></span></h3></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMultiSelect" data-testid="stMultiSelect"><label data-testid="stWidgetLabel" aria-hidden="true" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Alergi</p></div></label><div class="st-emotion-cache-x8gf4v euzcfsp0"><div data-baseweb="select" class="st-ae st-af st-co st-ah st-ai st-aj st-bb st-bc st-b8"><div class="st-au st-ax st-av st-aw st-bb st-bd st-b8 st-b3 st-b4 st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-b1 st-bo st-bp st-bq st-br st-bs st-bt st-bu st-dj st-dk"><div class="st-bb st-bc st-bw st-bx st-by st-b3 st-bz st-dl st-bd st-cj st-ck st-dm st-cm st-dn"><div class="st-bc st-cb st-c7 st-cc st-cd st-ce st-cf st-cg st-ay st-bb st-ch st-ar st-as st-b6 st-b5 st-cj st-ck st-cl st-cm st-am st-cn"><input aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" aria-label="Alergi" role="combobox" tabindex="0" class="st-ae st-af st-co st-ah st-ai st-aj st-bp st-cp st-di st-c7 st-cr st-cd st-ce st-cf st-cg st-ay st-cb st-ch st-ar st-as st-b6 st-b5 st-cj st-ck st-cl st-cm" value=""><div class="st-ae st-af st-co st-ah st-ai st-aj st-cs st-ct st-cu st-cv st-cw st-cx st-cy"></div></div><div class="st-do st-c7 st-bd st-c8 st-c9 st-dp">Choose options</div></div><div class="st-bb st-bc st-b3 st-cz st-bz st-d0 st-c4"><svg data-baseweb="icon" title="open" viewBox="0 0 24 24" class="st-cb st-d1 st-bp st-d2 st-d3" style="cursor: pointer;"><title>open</title><path transform="rotate(270, 12, 12)" fill-rule="evenodd" clip-rule="evenodd" d="M9 12C9 12.2652 9.10536 12.5196 9.29289 12.7071L13.2929 16.7071C13.6834 17.0976 14.3166 17.0976 14.7071 16.7071C15.0976 16.3166 15.0976 15.6834 14.7071 15.2929L11.4142 12L14.7071 8.70711C15.0976 8.31658 15.0976 7.68342 14.7071 7.29289C14.3166 6.90237 13.6834 6.90237 13.2929 7.29289L9.29289 11.2929C9.10536 11.4804 9 11.7348 9 12Z"></path></svg></div></div></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMultiSelect" data-testid="stMultiSelect"><label data-testid="stWidgetLabel" aria-hidden="true" class="st-emotion-cache-1wf904r e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Kategori yang Dihindari</p></div></label><div class="st-emotion-cache-x8gf4v euzcfsp0"><div data-baseweb="select" class="st-ae st-af st-co st-ah st-ai st-aj st-bb st-bc st-b8"><div class="st-au st-ax st-av st-aw st-bb st-bd st-b8 st-b3 st-b4 st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-bm st-bn st-b1 st-bo st-bp st-bq st-br st-bs st-bt st-bu st-dj st-dk"><div class="st-bb st-bc st-bw st-bx st-by st-b3 st-bz st-dl st-bd st-cj st-ck st-dm st-cm st-dn"><div class="st-bc st-cb st-c7 st-cc st-cd st-ce st-cf st-cg st-ay st-bb st-ch st-ar st-as st-b6 st-b5 st-cj st-ck st-cl st-cm st-am st-cn"><input aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" aria-label="Kategori yang Dihindari" role="combobox" tabindex="0" class="st-ae st-af st-co st-ah st-ai st-aj st-bp st-cp st-di st-c7 st-cr st-cd st-ce st-cf st-cg st-ay st-cb st-ch st-ar st-as st-b6 st-b5 st-cj st-ck st-cl st-cm" value=""><div class="st-ae st-af st-co st-ah st-ai st-aj st-cs st-ct st-cu st-cv st-cw st-cx st-cy"></div></div><div class="st-do st-c7 st-bd st-c8 st-c9 st-dp">Choose options</div></div><div class="st-bb st-bc st-b3 st-cz st-bz st-d0 st-c4"><svg data-baseweb="icon" title="open" viewBox="0 0 24 24" class="st-cb st-d1 st-bp st-d2 st-d3" style="cursor: pointer;"><title>open</title><path transform="rotate(270, 12, 12)" fill-rule="evenodd" clip-rule="evenodd" d="M9 12C9 12.2652 9.10536 12.5196 9.29289 12.7071L13.2929 16.7071C13.6834 17.0976 14.3166 17.0976 14.7071 16.7071C15.0976 16.3166 15.0976 15.6834 14.7071 15.2929L11.4142 12L14.7071 8.70711C15.0976 8.31658 15.0976 7.68342 14.7071 7.29289C14.3166 6.90237 13.6834 6.90237 13.2929 7.29289L9.29289 11.2929C9.10536 11.4804 9 11.7348 9 12Z"></path></svg></div></div></div></div></div></div></div></div></div><div class="stElementContainer element-container st-key-FormSubmitter-input_form-Lanjut-ke-Alokasi-Kalori st-emotion-cache-r6om3p e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="auto" height="auto" overflow="visible"><div class="st-emotion-cache-k008qs emjbblw0"><div class="stFormSubmitButton st-emotion-cache-8atqhb e1mlolmg0" data-testid="stFormSubmitButton"><button kind="secondaryFormSubmit" data-testid="stBaseButton-secondaryFormSubmit" aria-label="" class="st-emotion-cache-1aygta el4r43z7"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>Lanjut ke Alokasi Kalori</p></div></button></div></div></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><style>
+div[data-modal-container='true'][key='alokasi_modal'] {
+    position: fixed; 
+    width: 100vw !important;
+    left: 0;
+    z-index: 999992;
+}
+
+div[data-modal-container='true'][key='alokasi_modal'] > div:first-child {
+    margin: auto;
+}
+
+div[data-modal-container='true'][key='alokasi_modal'] h1 a {
+    display: none
+}
+
+div[data-modal-container='true'][key='alokasi_modal']::before {
+        position: fixed;
+        content: ' ';
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        z-index: 1000;
+        background-color: rgba(50,50,50,0.8);
+}
+div[data-modal-container='true'][key='alokasi_modal'] > div:first-child {
+    max-width: 744px;
+}
+
+div[data-modal-container='true'][key='alokasi_modal'] > div:first-child > div:first-child {
+    width: unset !important;
+    background-color: #fff; /* Will be overridden if possible */
+    padding: 20px;
+    margin-top: 40px;
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-bottom: -40px;
+    z-index: 1001;
+    border-radius: 5px;
+}
+div[data-modal-container='true'][key='alokasi_modal'] > div:first-child > div:first-child > div:first-child  {
+    overflow-y: scroll;
+    max-height: 80vh;
+    overflow-x: hidden;
+    max-width: 744px;
+}
+
+div[data-modal-container='true'][key='alokasi_modal'] > div > div:nth-child(2)  {
+    z-index: 1003;
+    position: absolute;
+}
+div[data-modal-container='true'][key='alokasi_modal'] > div > div:nth-child(2) > div {
+    text-align: right;
+    padding-right: 20px;
+    max-width: 744px;
+}
+
+div[data-modal-container='true'][key='alokasi_modal'] > div > div:nth-child(2) > div > button {
+    right: 0;
+    margin-top: 54px;
+}
+</style></div></div></div><div direction="column" class="stVerticalBlock st-emotion-cache-p6n0jw e1msl4mp2" data-testid="stVerticalBlock" data-test-scroll-behavior="normal" data-modal-container="true" key="alokasi_modal"><div direction="column" class="stVerticalBlock st-emotion-cache-p6n0jw e1msl4mp2" data-testid="stVerticalBlock" data-test-scroll-behavior="normal"><div direction="row" class="stHorizontalBlock st-emotion-cache-rra9ig e1msl4mp2" data-testid="stHorizontalBlock" data-test-scroll-behavior="normal" style="background-color: rgb(24, 25, 26);"><div class="stColumn st-emotion-cache-1kb9zjm e1msl4mp1" data-testid="stColumn"><div direction="column" height="100%" class="stVerticalBlock st-emotion-cache-ko87jo e1msl4mp2" data-testid="stVerticalBlock"><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stHeading" data-testid="stHeading"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div data-testid="stHeadingWithActionElements" class="st-emotion-cache-1t8vfw5 e1fxfrsf2"><h2 id="atur-alokasi-kalori">Atur Alokasi Kalori<span data-testid="stHeaderActionElements" class="st-emotion-cache-gi0tri e1fxfrsf3"><a href="#atur-alokasi-kalori" class="st-emotion-cache-1tg4cha e1fxfrsf1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h3a5 5 0 0 1 5 5 5 5 0 0 1-5 5h-3m-6 0H6a5 5 0 0 1-5-5 5 5 0 0 1 5-5h3"></path><line x1="8" y1="12" x2="16" y2="12"></line></svg></a></span></h2></div></div></div></div></div></div><div class="stColumn st-emotion-cache-1996n8q e1msl4mp1" data-testid="stColumn"><div direction="column" height="100%" class="stVerticalBlock st-emotion-cache-ko87jo e1msl4mp2" data-testid="stVerticalBlock"><div class="stElementContainer element-container st-key-alokasi_modal-close st-emotion-cache-r6om3p e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="auto" height="auto" overflow="visible"><div class="stButton st-emotion-cache-8atqhb e1mlolmg0" data-testid="stButton"><button kind="secondary" data-testid="stBaseButton-secondary" aria-label="" class="st-emotion-cache-1aygta el4r43z2"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>X</p></div></button></div></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><hr></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><style>
+div[role='radiogroup'] label, div[role='radiogroup'] span, div[role='radiogroup'] div[data-testid='stMarkdownContainer'] {
+    color: #fff !important;
+}
+div[role='radiogroup'] {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+/* Hilangkan jarak kosong di atas radio group dalam modal */
+.stModal > div > div > div > div:first-child {
+    margin-bottom: 0 !important;
+}
+/* Overlay tetap semi-transparan */
+.stModal > div:first-child {
+    background: rgba(24, 25, 26, 0.6) !important;
+    backdrop-filter: blur(2px);
+}
+/* Konten utama modal: pastikan background solid dan padding cukup */
+.stModal [data-modal-container] {
+    background: #23272B !important;
+    color: #fff !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 32px rgba(33,150,243,0.15);
+    padding: 2rem 1.5rem !important;
+}
+/* Semua teks di dalam modal tetap putih */
+.stModal label, .stModal span, .stModal div[data-testid='stMarkdownContainer'] {
+    color: #fff !important;
+}
+</style></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><style>
+.custom-modal-content {
+    background: #23272B !important;
+    color: #fff !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 32px rgba(33,150,243,0.15) !important;
+    padding: 2rem 1.5rem !important;
+    margin: 0 auto !important;
+    max-width: 700px !important;
+}
+.custom-modal-content * {
+    color: #fff !important;
+}
+</style></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div class="custom-modal-content"></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.2rem; color: rgb(255, 255, 255);">Pilih Pola Alokasi Kalori</div></div></div></div><div class="stElementContainer element-container st-emotion-cache-9ko04w e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="fit-content" height="auto" overflow="visible"><div class="stRadio" data-testid="stRadio"><label data-testid="stWidgetLabel" aria-hidden="true" class="st-emotion-cache-1dgfhal e1gk92lc0"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1vf9aa4 e1fxfrsf0"><p>Pola</p></div></label><div role="radiogroup" aria-label="Pola" class="st-b3 st-dl st-dq st-dr st-ds st-dt st-du st-dk"><label data-baseweb="radio" class="st-dv st-b3 st-dw st-ds st-ar st-dx st-as st-cl st-dy st-dz"><div class="st-bz st-e0 st-e1 st-e2 st-e3 st-e4 st-ay st-b3 st-e5 st-e6 st-e7 st-b5 st-e8 st-b6 st-ch st-e9 st-ea st-cz st-b1 st-bo"><div class="st-eb st-e1 st-e2 st-e3 st-e4 st-ec st-b1 st-bo st-ed"></div></div><input name="" tabindex="0" type="radio" class="st-ee st-cw st-ar st-b5 st-as st-b6 st-cj st-cm st-ck st-cl st-ef st-cs" value="0" checked=""><div class="st-e9 st-eg st-bp st-ae st-af st-co st-ah st-ai st-aj st-bc st-eh"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>🍽️ Pola Seimbang - Distribusi kalori yang seimbang untuk semua waktu makan</p></div></div></label><label data-baseweb="radio" class="st-dv st-b3 st-dw st-ds st-ar st-dx st-as st-cl st-dy st-dz"><div class="st-bz st-ei st-e1 st-e2 st-e3 st-e4 st-ay st-b3 st-e5 st-e6 st-e7 st-b5 st-e8 st-b6 st-ch st-e9 st-ea st-cz st-b1 st-bo"><div class="st-ej st-e1 st-e2 st-e3 st-e4 st-ek st-b1 st-bo st-el"></div></div><input name="" tabindex="-1" type="radio" class="st-ee st-cw st-ar st-b5 st-as st-b6 st-cj st-cm st-ck st-cl st-ef st-cs" value="1"><div class="st-e9 st-eg st-bp st-ae st-af st-co st-ah st-ai st-aj st-bc st-eh"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>🌅 Sarapan Berat - Sarapan lebih banyak, makan malam lebih sedikit</p></div></div></label><label data-baseweb="radio" class="st-dv st-b3 st-dw st-ds st-ar st-dx st-as st-cl st-dy st-dz"><div class="st-bz st-ei st-e1 st-e2 st-e3 st-e4 st-ay st-b3 st-e5 st-e6 st-e7 st-b5 st-e8 st-b6 st-ch st-e9 st-ea st-cz st-b1 st-bo"><div class="st-ej st-e1 st-e2 st-e3 st-e4 st-ek st-b1 st-bo st-el"></div></div><input name="" tabindex="-1" type="radio" class="st-ee st-cw st-ar st-b5 st-as st-b6 st-cj st-cm st-ck st-cl st-ef st-cs" value="2"><div class="st-e9 st-eg st-bp st-ae st-af st-co st-ah st-ai st-aj st-bc st-eh"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>🌞 Makan Siang Berat - Makan siang sebagai waktu makan utama</p></div></div></label><label data-baseweb="radio" class="st-dv st-b3 st-dw st-ds st-ar st-dx st-as st-cl st-dy st-dz"><div class="st-bz st-ei st-e1 st-e2 st-e3 st-e4 st-ay st-b3 st-e5 st-e6 st-e7 st-b5 st-e8 st-b6 st-ch st-e9 st-ea st-cz st-b1 st-bo"><div class="st-ej st-e1 st-e2 st-e3 st-e4 st-ek st-b1 st-bo st-el"></div></div><input name="" tabindex="-1" type="radio" class="st-ee st-cw st-ar st-b5 st-as st-b6 st-cj st-cm st-ck st-cl st-ef st-cs" value="3"><div class="st-e9 st-eg st-bp st-ae st-af st-co st-ah st-ai st-aj st-bc st-eh"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>🌙 Makan Malam Berat - Makan malam sebagai waktu makan utama</p></div></div></label><label data-baseweb="radio" class="st-dv st-b3 st-dw st-ds st-ar st-dx st-as st-cl st-dy st-dz"><div class="st-bz st-ei st-e1 st-e2 st-e3 st-e4 st-ay st-b3 st-e5 st-e6 st-e7 st-b5 st-e8 st-b6 st-ch st-e9 st-ea st-cz st-b1 st-bo"><div class="st-ej st-e1 st-e2 st-e3 st-e4 st-ek st-b1 st-bo st-el"></div></div><input name="" tabindex="-1" type="radio" class="st-ee st-cw st-ar st-b5 st-as st-b6 st-cj st-cm st-ck st-cl st-ef st-cs" value="4"><div class="st-e9 st-eg st-bp st-ae st-af st-co st-ah st-ai st-aj st-bc st-eh"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>🍎 Snack Ringan - Snack minimal, fokus pada 3 waktu makan utama</p></div></div></label></div></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><div style="margin-bottom: 1.2rem; margin-top: 0.7rem; display: flex; gap: 1rem; justify-content: space-between;">
+    <div style="flex: 1 1 0%; background: rgb(35, 39, 43); border-radius: 1rem; padding: 1.1rem 0.5rem; text-align: center; box-shadow: rgba(33, 150, 243, 0.07) 0px 2px 8px;">
+        <div style="font-size: 1.1rem; color: rgb(129, 199, 132); font-weight: 600;">Sarapan</div>
+        <div style="font-size: 1.5rem; color: rgb(255, 255, 255); font-weight: 700;">25%</div>
+    </div>
+    <div style="flex: 1 1 0%; background: rgb(35, 39, 43); border-radius: 1rem; padding: 1.1rem 0.5rem; text-align: center; box-shadow: rgba(33, 150, 243, 0.07) 0px 2px 8px;">
+        <div style="font-size: 1.1rem; color: rgb(129, 199, 132); font-weight: 600;">Makan Siang</div>
+        <div style="font-size: 1.5rem; color: rgb(255, 255, 255); font-weight: 700;">35%</div>
+    </div>
+    <div style="flex: 1 1 0%; background: rgb(35, 39, 43); border-radius: 1rem; padding: 1.1rem 0.5rem; text-align: center; box-shadow: rgba(33, 150, 243, 0.07) 0px 2px 8px;">
+        <div style="font-size: 1.1rem; color: rgb(129, 199, 132); font-weight: 600;">Makan Malam</div>
+        <div style="font-size: 1.5rem; color: rgb(255, 255, 255); font-weight: 700;">30%</div>
+    </div>
+    <div style="flex: 1 1 0%; background: rgb(35, 39, 43); border-radius: 1rem; padding: 1.1rem 0.5rem; text-align: center; box-shadow: rgba(33, 150, 243, 0.07) 0px 2px 8px;">
+        <div style="font-size: 1.1rem; color: rgb(129, 199, 132); font-weight: 600;">Snack</div>
+        <div style="font-size: 1.5rem; color: rgb(255, 255, 255); font-weight: 700;">10%</div>
+    </div>
+</div></div></div></div><div class="stElementContainer element-container st-key-submit_alokasi st-emotion-cache-r6om3p e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="auto" height="auto" overflow="visible"><div class="stButton st-emotion-cache-8atqhb e1mlolmg0" data-testid="stButton"><button kind="secondary" data-testid="stBaseButton-secondary" aria-label="" class="st-emotion-cache-1aygta el4r43z2"><div data-testid="stMarkdownContainer" class="st-emotion-cache-18dfs13 e1fxfrsf0"><p>Dapatkan Rekomendasi</p></div></button></div></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"></div></div></div></div></div><div class="stElementContainer element-container st-emotion-cache-r6om3p e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="auto" height="auto" overflow="visible"><iframe class="stIFrame st-emotion-cache-1s06nf2 e3tg43n0" data-testid="stIFrame" allow="accelerometer; ambient-light-sensor; autoplay; battery; camera; clipboard-write; document-domain; encrypted-media; fullscreen; geolocation; gyroscope; layout-animations; legacy-image-formats; magnetometer; microphone; midi; oversized-images; payment; picture-in-picture; publickey-credentials-get; sync-xhr; usb; vr ; wake-lock; xr-spatial-tracking" srcdoc="
+            <script>
+            // STREAMLIT-MODAL-IFRAME-alokasi_modal <- Don't remove this comment. It's used to find our iframe
+            const iframes = parent.document.body.getElementsByTagName('iframe');
+            let container
+            for(const iframe of iframes)
+            {
+            if (iframe.srcdoc.indexOf(&quot;STREAMLIT-MODAL-IFRAME-alokasi_modal&quot;) !== -1) {
+                container = iframe.parentNode.previousSibling;
+                container.setAttribute('data-modal-container', 'true');
+                container.setAttribute('key', 'alokasi_modal');
+                
+                // Copy background color from body
+                const contentDiv = container.querySelector('div:first-child > div:first-child');
+                contentDiv.style.backgroundColor = getComputedStyle(parent.document.body).backgroundColor;
+            }
+            }
+            </script>
+            " height="0" scrolling="no" sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-downloads" title="st.iframe"></iframe></div><div class="stElementContainer element-container st-emotion-cache-v3w3zg e1msl4mp0" data-testid="stElementContainer" data-stale="false" width="100%" height="auto" overflow="visible"><div class="stMarkdown" data-testid="stMarkdown"><div data-testid="stMarkdownContainer" class="st-emotion-cache-1rjgyx1 e1fxfrsf0"><style>
+div[role='radiogroup'] label, div[role='radiogroup'] span, div[role='radiogroup'] div[data-testid='stMarkdownContainer'] {
+    color: #fff !important;
+}
+div[role='radiogroup'] {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+/* Hilangkan jarak kosong di atas radio group dalam modal */
+.stModal > div > div > div > div:first-child {
+    margin-bottom: 0 !important;
+}
+</style></div></div></div></div></div>
